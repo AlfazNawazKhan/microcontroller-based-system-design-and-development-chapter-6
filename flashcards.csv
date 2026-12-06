@@ -1,0 +1,9 @@
+﻿Front,Back,Chapter,Category,Difficulty
+Serial vs Parallel Communication,"Serial transmits data bit-by-bit over 1 or 2 lines (long distance, fewer pins). Parallel transmits entire bytes simultaneously over 8+ lines (short distance, many pins).",Chapter 6: Communication Protocols & Platforms,Protocols,Medium
+What is UART?,Universal Asynchronous Receiver-Transmitter: Full-duplex serial protocol using TX and RX lines without a shared clock line.,Chapter 6: Communication Protocols & Platforms,UART,Easy
+What is I2C?,"Inter-Integrated Circuit: Synchronous, multi-master 2-wire serial bus using SDA (Data) and SCL (Clock) lines with open-drain pull-up resistors.",Chapter 6: Communication Protocols & Platforms,I2C,Hard
+What is SPI?,"Serial Peripheral Interface: High-speed synchronous 4-wire serial protocol (MOSI, MISO, SCK, CS/SS).",Chapter 6: Communication Protocols & Platforms,SPI,Hard
+Arduino Uno MCU Specs,"ATmega328P MCU, 5V Operating Voltage, 32KB Flash Memory, 2KB SRAM, 1KB EEPROM, 16MHz clock.",Chapter 6: Communication Protocols & Platforms,Arduino,Easy
+Arduino Shield,"An add-on expansion board plugged directly onto Arduino header pins (e.g. Motor Shield, Relay Shield, Ethernet Shield).",Chapter 6: Communication Protocols & Platforms,Arduino,Easy
+4 Building Blocks of IoT Systems,1. Sensors & Actuators 2. Edge Processors/MCUs 3. Communication Gateways 4. Cloud Application/Analytics.,Chapter 6: Communication Protocols & Platforms,IoT,Medium
+Raspberry Pi vs Arduino in IoT,Arduino is a real-time microcontroller for direct sensor/actuator timing. Raspberry Pi is a single-board computer running Linux for high-level gateways & data processing.,Chapter 6: Communication Protocols & Platforms,IoT,Hard
